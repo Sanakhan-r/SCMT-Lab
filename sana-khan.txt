@@ -1,0 +1,7 @@
+Name: Sana Khan
+Role: Student
+University: UET TAXILA
+Program: Software Engineering Technology 
+Interests: Web Development, GitHub, Learning New Technologies
+GitHub: Sanakhan-r
+Goal: To become a skilled Software Developer
